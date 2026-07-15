@@ -1,0 +1,97 @@
+.lp-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Animated background */
+.lp-bg {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, #4f46e5, #0f172a);
+  animation: moveBg 10s infinite alternate;
+  z-index: 0;
+}
+
+@keyframes moveBg {
+  from { transform: translate(-20%, -20%); }
+  to { transform: translate(0%, 0%); }
+}
+
+.lp-content {
+  text-align: center;
+  color: white;
+  z-index: 1;
+}
+
+.lp-title {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.lp-subtitle {
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.lp-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.lp-card {
+  width: 260px;
+  padding: 25px;
+  border-radius: 16px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: 0.3s ease;
+}
+
+.lp-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.lp-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.lp-card h3 {
+  margin-bottom: 5px;
+}
+
+.lp-card p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.lp-card button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.lp-card.user button {
+  background: #3b82f6;
+  color: white;
+}
+
+.lp-card.admin button {
+  background: #ef4444;
+  color: white;
+}
